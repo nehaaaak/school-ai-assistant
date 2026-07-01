@@ -1,0 +1,46 @@
+# Environment & secrets 
+.env
+.env.local
+*.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Database 
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs 
+logs/*
+!logs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS 
+.DS_Store
+Thumbs.db
+
+# Misc
+*.bak
+.coverage
+htmlcov/
